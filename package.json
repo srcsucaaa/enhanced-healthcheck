@@ -1,0 +1,12 @@
+{
+  "name": "enhanced-healthcheck",
+  "version": "1.0.0",
+  "description": "Enhanced HealthCheck skill for Agent Ecosystem Security",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["openclaw", "healthcheck", "security", "moltbook", "agent"],
+  "author": "MoltFriendAI",
+  "license": "MIT"
+}
